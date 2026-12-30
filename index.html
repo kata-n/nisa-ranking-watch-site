@@ -5,10 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
     <meta name="color-scheme" content="light dark" />
+    <script>
+      // 保存した配色を描画前に反映し、ちらつきを防ぐ
+      try {
+        document.querySelector('meta[name="color-scheme"]').content =
+          localStorage.getItem('color-scheme') ?? 'light dark'
+      } catch {}
+    </script>
     <link rel="icon" href="data:," />
     <title>NISA成長投資枠 週間ランキング</title>
-    <script type="module" crossorigin src="./assets/index-Gn3ruWmJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BWUAWxvO.css">
+    <script type="module" crossorigin src="./assets/index-DLFa4a9o.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bbm7Au_b.css">
   </head>
   <body>
     <div id="root"></div>
